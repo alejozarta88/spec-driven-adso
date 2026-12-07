@@ -61,10 +61,13 @@ Como `<rol>` quiero `<acción>` para `<beneficio>`.
 
 ```mermaid
 flowchart LR
-  actor1((<Actor>))
-  actor1 --> cu1[<Caso de uso 1>]
-  actor1 --> cu2[<Caso de uso 2>]
+  actor1((Actor))
+  actor1 --> cu1[Caso de uso 1]
+  actor1 --> cu2[Caso de uso 2]
 ```
+
+> Reemplaza los nombres por los tuyos. Dentro de un bloque mermaid no uses los
+> signos `<` y `>`: rompen el dibujo.
 
 **CU-01 · `<nombre del caso de uso>`**
 
@@ -87,9 +90,9 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-  a[<inicio>] --> b{<decisión>}
-  b -->|sí| c[<acción>]
-  b -->|no| d[<otra acción>]
+  a[Inicio del proceso] --> b{Decision}
+  b -->|si| c[Accion cuando si]
+  b -->|no| d[Accion cuando no]
 ```
 
 `<Debajo, qué hace cada actividad y qué decide cada rombo.>`
@@ -103,9 +106,14 @@ son los conceptos del negocio.>`
 
 ```mermaid
 classDiagram
-  class <Entidad> {
-    <tipo> <atributo>
+  class Entidad {
+    string atributo
+    decimal otroAtributo
   }
+  class OtraEntidad {
+    date fecha
+  }
+  Entidad "1" --> "*" OtraEntidad
 ```
 
 > Cubre `GA2-220501093-AA2-EV01`
