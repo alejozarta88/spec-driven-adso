@@ -5,37 +5,35 @@
   <img src=".github/banner.svg" alt="spec-driven-adso — Primero el spec, después el código" width="100%">
 </picture>
 
-<br><br>
+<br>
 
-[![Ficha](https://img.shields.io/badge/ficha-3466032-2f6b3a?style=flat-square)](https://github.com/alejozarta88/spec-driven-adso)
-[![Programa](https://img.shields.io/badge/programa-An%C3%A1lisis%20y%20Desarrollo%20de%20Software-45544a?style=flat-square)](#)
-[![SENA](https://img.shields.io/badge/SENA-Regional%20Quind%C3%ADo-45544a?style=flat-square)](#)
-[![Licencia](https://img.shields.io/badge/licencia-MIT-2f6b3a?style=flat-square)](LICENSE)
+Un spec define qué hace un sistema, para quién, cómo está construido por dentro y cuánto cuesta
+— **antes** de escribir código.
+Así se especifica el software en la industria, y así vamos a trabajar aquí.
 
-**Un spec define qué hace un sistema, para quién, cómo está construido por dentro y cuánto cuesta — antes de escribir código.**
-Esto es spec-driven development, y es como se especifica el software en la industria.
+### [▶&nbsp; Empieza leyendo un spec completo](proyectos/recoleccion-cafe/SPEC.md)
 
-[**Leer un spec completo**](proyectos/recoleccion-cafe/SPEC.md) · [**Escribir el tuyo**](plantilla/SPEC.md) · [**Cómo aportarlo**](CONTRIBUTING.md) · [**Ver publicados**](https://alejozarta88.github.io/spec-driven-adso/)
+[Escribir el mío](plantilla/SPEC.md) &nbsp;·&nbsp; [Cómo lo entrego](CONTRIBUTING.md) &nbsp;·&nbsp; [Ver los publicados](https://alejozarta88.github.io/spec-driven-adso/)
 
 </div>
 
----
+<br>
 
-## La ruta
+## Las seis secciones
 
-```mermaid
-flowchart LR
-  p1[1 · El problema]:::s --> p2[2 · Quién lo usa]:::s --> p3[3 · Por dentro]:::s
-  p3 --> p4[4 · El producto]:::s --> p5[5 · Cuánto cuesta]:::s --> p6[6 · Qué revisé]:::s
-  p6 --> fin([SPEC.md]):::f
-  classDef s fill:#e7f0e6,stroke:#2f6b3a,color:#15201a
-  classDef f fill:#2f6b3a,stroke:#2f6b3a,color:#ffffff
-```
+Siempre en el mismo orden. Son las mismas seis pantallas de la maqueta: si ya la hiciste, esto es
+pasar su contenido a texto, no trabajo nuevo.
 
-Seis secciones, siempre en el mismo orden. Son las mismas seis pantallas de la maqueta: si ya la
-hiciste, esto es pasar su contenido a texto, no trabajo nuevo.
+| | Sección | Qué va aquí | Evidencias que resuelve |
+|:--:|---|---|:--:|
+| **1** | **El problema** | Qué resuelve, de quién es el problema y cómo lo averiguaste | 1 |
+| **2** | **Quién lo usa y qué hace** | Historias de usuario con criterios, y el diagrama de casos de uso | 2 |
+| **3** | **Cómo funciona por dentro** | Diagrama de actividades y modelo de dominio | 2 |
+| **4** | **El producto** | Tres pantallas navegables y la ficha técnica | 1 |
+| **5** | **Cuánto cuesta y por qué** | Stack, tabla comparativa, presupuesto, la ecuación y el algoritmo | 7 |
+| **6** | **Qué revisé** | La lista de chequeo aplicada a tu propio trabajo, y qué ajustaste | 2 |
 
----
+<br>
 
 ## Por qué un spec y no un informe
 
@@ -47,7 +45,7 @@ sin tener que preguntarte nada. **Si tu spec deja dudas, el spec está incomplet
 al leerlo.
 
 <details>
-<summary><b>Los cuatro errores que más se repiten</b></summary>
+<summary><b>&nbsp;Los cuatro errores que más se repiten</b></summary>
 
 <br>
 
@@ -71,39 +69,39 @@ sola pregunta de la entrevista —¿hay señal en los lotes?— tumbó la soluci
 
 </details>
 
----
+<br>
 
 ## Qué competencia evidencia cada sección
 
 | Competencia | Qué pide | Secciones |
-|---|---|:---:|
+|---|---|:--:|
 | **220501093** · Evaluar requisitos de la solución de software | Analizar y documentar requisitos con metodologías y estándares | 1 · 2 · 3 · 6 |
 | **220501094** · Estructurar la propuesta técnica de la solución | Proponer, comparar y costear la solución | 4 · 5 |
 | **240201528** · Razonar cuantitativamente | Sustentar con números, ecuaciones y algoritmos | 5 |
 
----
+<br>
 
-## Cómo participo
+## Cómo lo entrego
 
-> Hay dos formas y **las dos valen igual para la nota**. La segunda deja, además, un aporte público
-> con tu nombre en un repositorio real.
+Dos formas, y **las dos valen igual para la nota**. La segunda deja, además, un aporte público con
+tu nombre en un repositorio real.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<th width="50%" align="left">Sin GitHub</th>
+<th width="50%" align="left">Con GitHub</th>
+</tr>
+<tr>
+<td valign="top">
 
-### 🟢 Sin GitHub
-
-1. Descarga [`plantilla/SPEC.md`](plantilla/SPEC.md) y escríbelo.
-2. Súbelo a la actividad que corresponda en Zajuna.
+1. Descarga [la plantilla](plantilla/SPEC.md) y escríbela.
+2. Súbela a la actividad que corresponda en Zajuna.
 3. Si quieres que se publique aquí con tu nombre, dilo en el comentario de la entrega.
 
 **No necesitas cuenta de GitHub ni saber git.**
 
 </td>
-<td width="50%" valign="top">
-
-### 🔵 Con GitHub
+<td valign="top">
 
 1. **Fork** a este repositorio.
 2. Crea `proyectos/tu-proyecto/SPEC.md`.
@@ -116,9 +114,9 @@ Todo desde el navegador, sin instalar nada. Quince minutos la primera vez.
 </tr>
 </table>
 
----
+<br>
 
-## Qué hay aquí
+## Qué hay en este repositorio
 
 ```
 spec-driven-adso/
@@ -127,10 +125,10 @@ spec-driven-adso/
 │   └── recoleccion-cafe/SPEC.md       ← el ejemplo completo. Empieza por aquí
 ├── docs/                              ← la guía publicada
 ├── CONTRIBUTING.md                    ← fork y pull request, paso a paso
-└── .github/                           ← plantilla de PR y de issues
+└── .github/                           ← plantillas de pull request y de issues
 ```
 
----
+<br>
 
 ## Sobre los datos personales
 
@@ -142,13 +140,15 @@ basta con escribirle al instructor o abrir un *issue*.
 Ningún spec de este repositorio contiene documentos de identidad, correos personales, teléfonos ni
 calificaciones.
 
+<br>
+
 ---
 
 <div align="center">
 
 **Mario Alejandro Zarta Arias** — instructor técnico y director de grupo, ficha 3466032
-Centro para el Desarrollo Tecnológico de la Construcción y la Industria · Regional Quindío · SENA
 
-<sub>El contenido de los specs es de sus autores. El andamiaje del repositorio se publica bajo <a href="LICENSE">licencia MIT</a>.</sub>
+<sub>Centro para el Desarrollo Tecnológico de la Construcción y la Industria · Regional Quindío · SENA<br>
+El contenido de los specs es de sus autores. El andamiaje se publica bajo <a href="LICENSE">licencia MIT</a>.</sub>
 
 </div>
