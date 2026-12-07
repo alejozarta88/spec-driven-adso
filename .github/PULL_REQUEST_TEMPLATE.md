@@ -1,10 +1,17 @@
+<!-- Título del PR: spec: Nombre Apellido — Nombre del proyecto -->
+
 ## Mi proyecto
 
-**Nombre:** 
-**Carpeta:** `proyectos/`
+**Nombre del proyecto:** 
+**Nombre y apellido:** 
+**Carpeta:** `proyectos/apellido-nombre/SPEC.md`
+**Rama:** `spec/apellido-nombre`
 **Ficha:** 3466032
 
 ## Antes de pedir revisión
+
+- [ ] La carpeta y la rama usan la nomenclatura de arriba, en minúsculas y con guiones
+- [ ] Subí también la entrega a Zajuna (aquí no se registra la nota)
 
 - [ ] Las seis secciones están completas y no quedó texto de la plantilla sin reemplazar
 - [ ] Las historias de usuario tienen criterios de aceptación verificables

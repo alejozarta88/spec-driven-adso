@@ -95,17 +95,20 @@ tu nombre en un repositorio real.
 <td valign="top">
 
 1. Descarga [la plantilla](plantilla/SPEC.md) y escríbela.
-2. Súbela a la actividad que corresponda en Zajuna.
-3. Si quieres que se publique aquí con tu nombre, dilo en el comentario de la entrega.
+2. Nómbrala `Apellido_Nombre_SPEC.md`.
+3. Súbela a la actividad que corresponda en Zajuna.
+4. Si quieres que se publique aquí con tu nombre, dilo en el comentario de la entrega.
 
 **No necesitas cuenta de GitHub ni saber git.**
+Si Zajuna no te deja subir, mándala a `mzarta@sena.edu.co`.
 
 </td>
 <td valign="top">
 
 1. **Fork** a este repositorio.
-2. Crea `proyectos/tu-proyecto/SPEC.md`.
-3. Abre un **pull request**.
+2. Crea `proyectos/apellido-nombre/SPEC.md`.
+3. Guárdalo en la rama `spec/apellido-nombre`.
+4. Abre un **pull request** titulado `spec: Nombre Apellido — Proyecto`.
 
 Todo desde el navegador, sin instalar nada. Quince minutos la primera vez.
 → [**El paso a paso**](CONTRIBUTING.md)
@@ -113,6 +116,11 @@ Todo desde el navegador, sin instalar nada. Quince minutos la primera vez.
 </td>
 </tr>
 </table>
+
+<br>
+
+**En los dos casos, sube tu trabajo a Zajuna**: la nota se registra allá. Este repositorio es la
+vitrina pública, no el libro de calificaciones.
 
 <br>
 
