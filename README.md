@@ -33,6 +33,11 @@ pasar su contenido a texto, no trabajo nuevo.
 | **5** | **Cuánto cuesta y por qué** | Stack, tabla comparativa, presupuesto, la ecuación y el algoritmo | 7 |
 | **6** | **Qué revisé** | La lista de chequeo aplicada a tu propio trabajo, y qué ajustaste | 2 |
 
+> **Dos partes van en inglés.** Para la ficha 3466032, «cómo se averiguó» de la sección 1 se
+> escribe en inglés y en pasado, y la sección 5 completa se escribe en inglés con comparativos y
+> superlativos. Señálalas con `[ENGLISH]`. El resto del spec va en español. Así concertado con la
+> instructora de inglés el 7 de diciembre de 2026.
+
 <br>
 
 ## Por qué un spec y no un informe

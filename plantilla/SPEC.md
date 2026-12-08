@@ -20,7 +20,14 @@
 `<Qué problema resuelve tu proyecto y de quién es ese problema. Dos o tres párrafos, sin
 tecnicismos: como se lo contarías a alguien que no es del área.>`
 
-### Cómo se averiguó
+### Cómo se averiguó  `[ENGLISH]`
+
+> **Esta parte se escribe en inglés, en tiempo pasado.** Cuenta qué hiciste para entender el
+> problema: a quién entrevistaste, qué observaste, qué borrador cambiaste, qué ajuste aplicaste.
+> *I interviewed three farm owners. I observed the process for two days. I wrote a first draft and
+> then I changed the solution, because I found that there was no mobile signal in the fields.*
+> Califica la instructora de inglés. El resto de la sección 1 va en español.
+
 
 `<A quién le preguntaste y qué le preguntaste. Si hiciste una encuesta o una entrevista, pon aquí
 la ficha del instrumento: objetivo, técnica, a quién se aplicó y las preguntas.>`
@@ -137,7 +144,16 @@ classDiagram
 
 ---
 
-## 5. Cuánto cuesta y por qué
+## 5. Cuánto cuesta y por qué  `[ENGLISH]`
+
+> **Esta sección se escribe completa en inglés, con comparativos y superlativos.** Compara
+> tecnología contra tecnología, costo contra costo, alternativa contra alternativa; después
+> quédate con la mejor opción, descríbela en superlativo y recomiéndala.
+> *Option A is cheaper than option B, but it is slower than the other two. Option C is the fastest
+> and the most reliable of the three. It is the best choice for this project, and this is why I
+> recommend it.*
+> Califica la instructora de inglés.
+
 
 ### Stack elegido y condiciones económicas
 
